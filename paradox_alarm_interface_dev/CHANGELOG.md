@@ -1,5 +1,10 @@
 # Changelog
 
+## Zones as child devices
+
+- Expose `MQTT_HOMEASSISTANT_CHILD_DEVICES` to turn off publishing zones as
+  Home Assistant child devices on Home Assistant before 2026.11.
+
 ## Module PGM support
 
 - Expose EVO bus-module PGM addresses and output counts.
