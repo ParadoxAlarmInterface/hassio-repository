@@ -46,6 +46,19 @@ credentials; do not keep the example password. The schema also exposes MQTT
 TLS, transport/protocol, QoS, entity naming, challenge authorization, notification
 filters and IP-interface bind settings.
 
+### Zones as child devices
+
+PAI publishes each zone as a child device of the panel. This requires Home
+Assistant 2026.11 or newer; on older versions set
+`MQTT_HOMEASSISTANT_CHILD_DEVICES: false` to keep zones as separate devices
+linked to the panel.
+
+When updating an existing installation, reload the MQTT integration once
+(Settings → Devices & services → MQTT → Reload) so Home Assistant converts the
+existing zone devices; device and entity ids are kept. The conversion cannot be
+undone by turning the option off again. See
+[PAI's documentation](https://github.com/ParadoxAlarmInterface/pai/blob/dev/docs/homeassistant-child-devices.md).
+
 ### EVO bus-module PGMs
 
 Add one entry per module under `MODULE_PGM_ADDRESSES`. For a PGM4 at bus

@@ -111,6 +111,7 @@
     "MQTT_PUBLISH_COMMAND_STATUS": {"name": "MQTT: publish command results", "description": "Publish command outcome messages to the command-status topic."},
     "MQTT_COMMAND_STATUS_TOPIC": {"name": "MQTT topic: command results", "description": "Command-result subtopic; normally command_status."},
     "MQTT_HOMEASSISTANT_AUTODISCOVERY_ENABLE": {"name": "Home Assistant: MQTT discovery", "description": "Create supported entities automatically. Requires MQTT enabled and Home Assistant connected to the same broker."},
+    "MQTT_HOMEASSISTANT_CHILD_DEVICES": {"name": "Home Assistant: zones as child devices", "description": "Publish each zone as a child device of the panel. Unset means enabled. Requires Home Assistant 2026.11 or newer; turn off on older versions. After updating, reload the MQTT integration once."},
     "MQTT_HOMEASSISTANT_CODE": {"name": "Home Assistant: alarm entity code", "description": "Optional Home Assistant code, not the panel PC password or PRT3 user code. Empty disables this code. Quote in YAML to preserve leading zeros."},
     "MQTT_DASH_PUBLISH": {"name": "MQTT Dash: publish configuration", "description": "Optional MQTT Dash integration. Leave disabled if unused."},
     "MQTT_DASH_TOPIC": {"name": "MQTT Dash: topic", "description": "Configuration topic; normally metrics/exchange/pai."},
